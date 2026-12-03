@@ -1,0 +1,21 @@
+{
+  "name": "taskflow-mini",
+  "version": "0.1.0",
+  "description": "TaskFlow Mini REST API service for cross-machine AI shared memory PoC",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/**/*.test.js"
+  },
+  "keywords": [
+    "taskflow",
+    "rest-api",
+    "mcp",
+    "shared-memory"
+  ],
+  "license": "MIT"
+}
